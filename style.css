@@ -106,3 +106,107 @@ img{
   flex: 1;
   min-width: 250px;
 }
+.values-item{
+   background: rgb(244, 218, 250);
+  padding: 1.5rem;
+  border-radius: 10px;
+  min-width: 200px;
+}
+.values-grid{
+  display: flex;                                
+  gap: 1.5rem;
+ flex-wrap: wrap;
+}
+.values-item h4{
+  color: #6a0dad;
+  font-weight: bold;
+}
+.contact-form{
+  max-width: 600px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+}
+.contact-form label{
+  margin-top: 1rem;
+}
+.contact-form input,.contact-form textarea{
+  padding: 0.7rem;
+  margin-top: 0.3rem;
+  border: 1px solid #333;
+  border-radius: 0.5rem;
+}
+.contact-form .radio-group{
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-top: 0.5rem;
+}
+.contact-form .radio-group label{
+  margin: 0;
+}
+.contact-form input[type="checkbox"]{
+  margin-right: 0.5rem;
+}
+.contact-form .checkbox{
+  margin-top: 1rem;
+}
+.contact-form button{
+  margin-top: 1.5rem;
+  padding: 0.8rem;
+  background: #6a0dad;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.contact-form button:hover{
+  background: #2e0255;
+}
+footer{
+  background: #6a0dad;
+  color: white;
+  text-align: center;
+  padding: 1rem;
+  margin-top: auto;
+}
+@media (max-width:768px){
+  .nav-bar{
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .nav-bar ul{
+    flex-direction: column;
+    gap: 0.5rem;
+    padding-top: 1rem;
+  }
+  .banner{
+    padding: 2rem 1rem;
+  }
+  .banner h2{
+    font-size: 2rem;
+  }
+  .btn-banner{
+    padding: 0.5rem 1.2rem;
+    font-size: 1rem;
+  }
+  .about .about-content{
+    flex-direction: column;
+    text-align: center;
+  }
+  .about-text, img{
+    flex: 1 1 100%;
+  }
+  .card-container{
+    flex-direction: column;
+  }
+  .card{
+    min-width: auto;
+  }
+  main{
+    padding: 1rem;
+  }
+  section{
+    margin-bottom: 2rem; 
+  }
+}
